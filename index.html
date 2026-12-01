@@ -287,8 +287,8 @@
     <div class="kicker"><span class="dot"></span>OSINT = Open Source Intelligence, underrättelser ur öppna källor &middot; sammanställd bulletin</div>
     <h1>OSINT-bulletinen</h1>
     <div class="masthead-meta">
-      <span>Ögonblicksbild hämtad <b>01 dec 2026, 02:19 UTC</b></span>
-      <span>10 poster &middot; 5 kategorier &middot; 3 markerade som kritiska</span>
+      <span>Ögonblicksbild hämtad <b>01 dec 2026, 15:17 UTC</b></span>
+      <span>10 poster &middot; 5 kategorier &middot; 4 markerade som kritiska</span>
     </div>
     <div class="refresh-row">
       <a class="refresh-btn" href="https://claude.ai/code/routines/trig_013StyD1gqtgkoKGBttL2AxZ" target="_blank" rel="noopener">&#8635; Hämta senaste nu</a>
@@ -345,18 +345,25 @@
       <a class="source" href="https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-18-2026" target="_blank" rel="noopener">Critical Threats / ISW ↗</a>
     </article>
 
-    <article class="card" data-cat="teknik" data-date="2026-11-17">
-      <div class="card-meta"><span class="tag">Teknik &amp; verifiering</span><span>&middot;</span><span>17 nov 2026</span></div>
-      <h2>Kaspersky: bakdörrarna GitDoor och GraphDoor smyger C2-trafik via GitHub och SharePoint</h2>
-      <p>Kasperskys forskningsgrupp GReAT publicerade den 17 november en rapport om &quot;Operation ShadowCloud&quot;, en spionagekampanj mot myndighetsmål i Asien och Afrika som bygger på två tidigare odokumenterade modulära bakdörrar. GitDoor hämtar kommandon och tillägg från ett offentligt GitHub-repo och skickar ut stulen data via ett separat, privat repo med hjälp av en personlig åtkomsttoken, medan GraphDoor autentiserar mot Microsoft med ett inbäddat klient-id och en hemlighet för att växla data via SharePoint över Microsoft Graph-API:et. Första åtkomst sker enligt forskarna ofta via fjärrhanteringsverktyget MeshCentral Agent. Genom att gömma kommando- och kontrolltrafik i legitima molntjänster undviker angriparna nätverksbaserad upptäckt; skapelsedatumen för de använda GitHub-repona tyder på att förberedelserna pågått sedan minst slutet av 2024. Kaspersky kan inte bevisa en direkt koppling men bedömer att en kinesisktalande grupp kan ligga bakom eller använda verktygen.</p>
-      <a class="source" href="https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html" target="_blank" rel="noopener">The Hacker News ↗</a>
-    </article>
-
     <article class="card" data-cat="verktyg" data-date="2026-11-17">
       <div class="card-meta"><span class="tag">Verktyg</span><span>&middot;</span><span>17 nov 2026</span></div>
       <h2>CNAS kartlägger ett decennium av iransk-ryskt drönarsamarbete med öppet geodataset</h2>
       <p>Tankesmedjan Center for a New American Security (CNAS) publicerade den 17 november rapporten &quot;Partners in Proliferation&quot;, som kartlägger ett decennium av militärt samarbete mellan Iran och Ryssland kring drönarproduktion. Rapporten argumenterar för att överföringen av kunskap och tillverkningskapacitet varit minst lika avgörande som själva vapenaffärerna, och att Ryssland nu på egen hand kan tillverka tusentals Shahed-drönare i månaden. Analysen bygger på TRADE, ett öppet geospatialt dataset som underhålls av CNAS:s försvarsprogram och som med satellitbilder och andra öppna källor kartlägger produktionsanläggningar och leveranskedjor kvalitativt snarare än genom enkla vapenräkningar.</p>
       <a class="source" href="https://www.cnas.org/publications/reports/partners-in-proliferation" target="_blank" rel="noopener">CNAS ↗</a>
+    </article>
+
+    <article class="card" data-cat="teknik" data-date="2026-11-12">
+      <div class="card-meta"><span class="tag">Teknik &amp; verifiering</span><span>&middot;</span><span>12 nov 2026</span></div>
+      <h2>FBI: nordkoreanska hackare stal över 400 miljoner dollar i krypto med deepfake-videosamtal</h2>
+      <p>Den 12 november meddelade det amerikanska justitiedepartementet att man beslagtagit molninfrastruktur bakom &quot;FaceStealer&quot;, ett nordkoreanskt bedrägeriupplägg som FBI tillskriver gruppen Sapphire Sleet, vilken bedöms vara en avknoppning av Lazarus Group. Enligt FBI har gruppen under de senaste 18 månaderna lurat anställda inom krypto- och Web3-branschen i falska videosamtal, där AI-genererade deepfake-ansikten och tidigare inspelat material imiterar betrodda kontakter eller kända branschprofiler för att få offren att installera skadlig kod under mötet. Upplägget ska ha drabbat över 900 offer och genererat mer än 400 miljoner dollar, med pengar tvättade genom nya kryptoplånböcker som enligt utredarna skapades i snitt var 25:e sekund. Nordkorea avvisar uppgifterna och kallar dem en politisk provokation.</p>
+      <a class="source" href="https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html" target="_blank" rel="noopener">The Hacker News ↗</a>
+    </article>
+
+    <article class="card" data-cat="bransch" data-date="2026-11-11">
+      <div class="card-meta"><span class="tag">Bransch</span><span>&middot;</span><span>11 nov 2026</span></div>
+      <h2>Masklik skadkod SCKit kapar ScreenConnect-sessioner hos amerikanska MSP-leverantörer</h2>
+      <p>Säkerhetsföretaget Huntress rapporterade att det den 11 november, inom loppet av 90 minuter, observerade den nya skadkoden SCKit installera falska ScreenConnect-klienter och relästjänster för sessionskakor på minst 288 datorer hos 48 olika kundorganisationer kopplade till angripna IT-leverantörer (MSP:er). Enligt Microsoft använder angriparna en MSP:s egen ScreenConnect-administrationsinstans för att fjärrstyra infekterade kundenheter, medan den masklika spridningsfunktionen utnyttjar den tidigare patchade sårbarheten CVE-2026-84869 för att hoppa vidare till teknikerns egen arbetsstation när denne ansluter för support. Som en försiktighetsåtgärd stängde ConnectWise av fem tredjepartstillägg, bland dem RMM+ och Labtech Plus, i omkring 400 partnermiljöer i väntan på en fullständig utredning av den ursprungliga intrångsvägen.</p>
+      <a class="source" href="https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html" target="_blank" rel="noopener">The Hacker News ↗</a>
     </article>
 
     <article class="card critical" data-cat="geopolitik" data-date="2026-11-10">
@@ -366,25 +373,18 @@
       <a class="source" href="https://www.fdd.org/analysis/8-tactics-foreign-actors-used-to-influence-the-2026-midterms/" target="_blank" rel="noopener">FDD ↗</a>
     </article>
 
-    <article class="card" data-cat="bransch" data-date="2026-11-05">
-      <div class="card-meta"><span class="tag">Bransch</span><span>&middot;</span><span>5 nov 2026</span></div>
-      <h2>CISA, FBI och tre myndigheter varnar för attacker mot industriella kyl- och kylkedjesystem</h2>
-      <p>Den 5 november publicerade CISA tillsammans med FBI, hälsodepartementet HHS, jordbruksdepartementet USDA och transportdepartementet DOT ett gemensamt faktablad som varnar för att angripare aktivt siktar in sig på industriella kylsystem och övervakningssystem för kylkedjan inom bland annat sjukvård, livsmedel och transport. Enligt myndigheterna kan angripare utnyttja autentiseringsbrister, kodinjicering och svaga konfigurationer för att fjärrstyra inställningar och tvinga enheter in i kontinuerliga värme- eller avfrostningscykler, vilket riskerar livsmedelsförstöring, utrustningsskador och brandrisk; varningen kommer efter en oktoberattack mot omkring 700 butiker i Frankrike och utredningar av liknande incidenter vid amerikanska militärbaser. Myndigheterna rekommenderar att operatörer tar bort onödig internetexponering, segmenterar sina OT-nätverk, inför flerfaktorsautentisering och byter ut föråldrad utrustning.</p>
-      <a class="source" href="https://www.bleepingcomputer.com/news/security/fbi-cisa-warn-of-cyberattacks-targeting-refrigeration-systems/" target="_blank" rel="noopener">BleepingComputer ↗</a>
-    </article>
-
-    <article class="card" data-cat="teknik" data-date="2026-11-05">
-      <div class="card-meta"><span class="tag">Teknik &amp; verifiering</span><span>&middot;</span><span>5 nov 2026</span></div>
-      <h2>CWPdoor: ny bakdörr kapar Linux-servrar via förgiftad uppdatering av Control Web Panel</h2>
-      <p>Den 5 november avslöjade forskningsteamet XLab vid det kinesiska säkerhetsföretaget QiAnXin bakdörren CWPdoor, som döljer sig i en trojaniserad version av webbservern cwpsrv i panelprogrammet Control Web Panel (CWP, tidigare CentOS Web Panel) för versionerna 1.15.10 och 1.24.0. Till skillnad från skadlig kod som kontinuerligt kontaktar en kommandoserver agerar CWPdoor passivt: den exekverar krypterade kommandon gömda i HTTP-headrar och raderar samtidigt sina egna spår i serverns åtkomstloggar, vilket gjorde att implantatet inte upptäcktes av något av 63 säkerhetsmotorer på VirusTotal vid första testet. Forskarna identifierade över 340 000 exponerade CWP-instanser globalt och ett bekräftat drabbat offer i Brasilien; eftersom installationen kräver root-åtkomst måste angriparna redan ha ett fotfäste på servern. XLab rekommenderar att administratörer letar efter ett misstänkt Unix-uttag, isolerar komprometterade servrar, ersätter den manipulerade binären och byter samtliga panellösenord.</p>
-      <a class="source" href="https://thehackernews.com/2026/11/hackers-hide-linux-backdoor-in-control.html" target="_blank" rel="noopener">The Hacker News ↗</a>
+    <article class="card critical" data-cat="bransch" data-date="2026-11-09">
+      <div class="card-meta"><span class="badge-critical">Kritiskt</span><span class="tag">Bransch</span><span>&middot;</span><span>9 nov 2026</span></div>
+      <h2>Frankrike pekar ut Irans revolutionsgarde som ansvarigt för attackerna mot butikskylar</h2>
+      <p>Den 9 november meddelade Frankrikes utrikesminister Jean-Noël Barrot att franska utredare pekar ut Shahid Kaveh, en offensiv enhet inom Irans revolutionsgarde (IRGC), som ansvarig för cyberattackerna den 11&ndash;12 oktober mot digitala kylstyrningar av märkena Danfoss och Dixell vid omkring 700 franska butiker och livsmedelslager, vilket enligt uppgifter orsakade minst 15 bränder. Utredarna uppger att de knutit Shahid Kaveh till attackerna genom att spåra den digitala infrastruktur som användes för sabotaget. Frankrike kallade upp Irans ambassadör och Barrot flaggade för ytterligare EU-sanktioner mot Teheran, som avfärdar anklagelserna som grundlösa. En liknande attackvåg som den 2 november drabbade kylsystem i åtta andra europeiska länder har ännu inte formellt kopplats till samma enhet.</p>
+      <a class="source" href="https://therecord.media/france-blames-iran-for-fridge-cyberattacks" target="_blank" rel="noopener">The Record ↗</a>
     </article>
 
   </div>
 
   <footer>
     <span>Manuellt sammanställd via webbsökning — inte ett automatiskt live-flöde.</span>
-    <span>Källor: <a href="https://kyivindependent.com/" target="_blank" rel="noopener">Kyiv Independent</a>, <a href="https://www.criticalthreats.org/" target="_blank" rel="noopener">Critical Threats / ISW</a>, <a href="https://www.fdd.org/" target="_blank" rel="noopener">FDD</a>, <a href="https://thehackernews.com/" target="_blank" rel="noopener">The Hacker News</a></span>
+    <span>Källor: <a href="https://kyivindependent.com/" target="_blank" rel="noopener">Kyiv Independent</a>, <a href="https://www.criticalthreats.org/" target="_blank" rel="noopener">Critical Threats / ISW</a>, <a href="https://www.fdd.org/" target="_blank" rel="noopener">FDD</a>, <a href="https://thehackernews.com/" target="_blank" rel="noopener">The Hacker News</a>, <a href="https://therecord.media/" target="_blank" rel="noopener">The Record</a></span>
   </footer>
 </div>
 
